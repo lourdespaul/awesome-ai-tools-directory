@@ -21,6 +21,7 @@ A free list of **400 directory submission sites** for AI tools, SaaS and startup
 - [Investor and startup databases](#investor-and-startup-databases) (3)
 - [Inspiration and feedback sites](#inspiration-and-feedback-sites) (4)
 - [Other directories](#other-directories) (1)
+- [AI tools with promo deals](#ai-tools-with-promo-deals) (1)
 - [Directories for backlinks: what actually helps](#directories-for-backlinks-what-actually-helps)
 - [How to use this list](#how-to-use-this-list)
 - [Contributing](#contributing)
@@ -507,6 +508,16 @@ Directories that do not fit the groups above.
 
 **[Back to top](#awesome-ai-tools-directory--saas-directories)**
 
+## AI tools with promo deals
+
+Verified promo codes on AI products. Check the redeem page before checkout. Data as of 2026-12-03.
+
+| Tool | Hub | Redeem | Code | Offer | Eligibility | Ends |
+| --- | --- | --- | --- | --- | --- | --- |
+| Taskade Genesis | [taskade.com/ai/startups](https://www.taskade.com/ai/startups) | [taskade.com/pricing](https://www.taskade.com/pricing) | CYBER | 30% off the first invoice on a yearly plan | New subscribers. Yearly plans and Max monthly qualify. Not monthly Starter/Pro/Business or Enterprise. Not a one-time license. | December 31 2026 |
+
+**[Back to top](#awesome-ai-tools-directory--saas-directories)**
+
 ## Directories for backlinks: what actually helps
 
 Directory listings are useful for discovery and referral traffic first, backlinks second.
@@ -527,7 +538,7 @@ Directory listings are useful for discovery and referral traffic first, backlink
 
 ## Contributing
 
-Know an AI tools directory or SaaS directory that is missing, closed or now paid? Open an issue or a pull request that edits [`data/saas-directories.csv`](data/saas-directories.csv). See [CONTRIBUTING.md](CONTRIBUTING.md).
+Know an AI tools directory or SaaS directory that is missing, closed or now paid? Open an issue or a pull request that edits [`data/saas-directories.csv`](data/saas-directories.csv). For a time-limited promo on an AI product, edit [`data/ai-tool-deals.csv`](data/ai-tool-deals.csv). See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
