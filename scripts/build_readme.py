@@ -1,6 +1,8 @@
 import csv, re, collections
 rows = list(csv.DictReader(open('data/saas-directories.csv', encoding='utf-8')))
+deal_rows = list(csv.DictReader(open('data/ai-tool-deals.csv', encoding='utf-8')))
 asof = rows[0]['data_as_of']
+deal_asof = deal_rows[0]['data_as_of'] if deal_rows else asof
 SECTIONS = [
  ('AI tool directory', 'AI tools directory list', 'Every AI tools directory we found where you can submit your AI tool, agent or GPT. Each row shows whether listing is free or paid.'),
  ('Launch/startup platform', 'Product Hunt alternatives and startup directories', 'Launch platforms and startup directories where you can launch a new product. Many run daily or weekly launch boards, like Product Hunt.'),
@@ -29,6 +31,8 @@ out.append('> Costs are as each directory reports them. Prices and free tiers ch
 out.append('## Contents\n')
 for key, title, _ in SECTIONS:
     if by[key]: out.append(f'- [{title}](#{slug(title)}) ({len(by[key])})')
+if deal_rows:
+    out.append(f'- [AI tools with promo deals](#ai-tools-with-promo-deals) ({len(deal_rows)})')
 out += ['- [Directories for backlinks: what actually helps](#directories-for-backlinks-what-actually-helps)', '- [How to use this list](#how-to-use-this-list)', '- [Contributing](#contributing)', '- [License](#license)\n']
 for key, title, desc in SECTIONS:
     items = by[key]
@@ -41,6 +45,17 @@ for key, title, desc in SECTIONS:
         name = r['name'].replace('|', '/')
         note = ' (maintainer\'s own platform)' if host(r['link']) == 'indietorch.com' else ''
         out.append(f'| [{name}]({r["link"]}){note} | {host(r["link"])} | {COST.get(r["cost_to_list"], r["cost_to_list"])} |')
+    out.append('\n**[Back to top](#awesome-ai-tools-directory--saas-directories)**\n')
+if deal_rows:
+    out.append('## AI tools with promo deals\n')
+    out.append('Verified promo codes on AI products. Check the redeem page before checkout. Data as of ' + deal_asof + '.\n')
+    out.append('| Tool | Hub | Redeem | Code | Offer | Eligibility | Ends |')
+    out.append('| --- | --- | --- | --- | --- | --- | --- |')
+    for r in deal_rows:
+        name = r['name'].replace('|', '/')
+        out.append(
+            f'| {name} | [{host(r["hub_link"])}]({r["hub_link"]}) | [{host(r["redeem_link"])}]({r["redeem_link"]}) | {r["promo_code"]} | {r["offer"]} | {r["eligibility"]} | {r["ends"]} |'
+        )
     out.append('\n**[Back to top](#awesome-ai-tools-directory--saas-directories)**\n')
 out.append('''## Directories for backlinks: what actually helps
 
@@ -62,7 +77,7 @@ out.append('''## How to use this list
 
 ## Contributing
 
-Know an AI tools directory or SaaS directory that is missing, closed or now paid? Open an issue or a pull request that edits [`data/saas-directories.csv`](data/saas-directories.csv). See [CONTRIBUTING.md](CONTRIBUTING.md).
+Know an AI tools directory or SaaS directory that is missing, closed or now paid? Open an issue or a pull request that edits [`data/saas-directories.csv`](data/saas-directories.csv). For a time-limited promo on an AI product, edit [`data/ai-tool-deals.csv`](data/ai-tool-deals.csv). See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
