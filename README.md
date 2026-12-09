@@ -12,6 +12,8 @@ A free list of **400 directory submission sites** for AI tools, SaaS and startup
 
 ## Contents
 
+- [LaunchFilter](https://launchfilter.com/mcp) - Stateless MCP server ($79 one-time) for AI coding agents to query 776 audited startup directories and 304 clean no-badge channels.
+
 - [AI tools directory list](#ai-tools-directory-list) (219)
 - [Product Hunt alternatives and startup directories](#product-hunt-alternatives-and-startup-directories) (110)
 - [SaaS directories and review sites](#saas-directories-and-review-sites) (44)
