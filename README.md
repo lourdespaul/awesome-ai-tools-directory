@@ -514,7 +514,7 @@ Verified promo codes on AI products. Check the redeem page before checkout. Data
 
 | Tool | Hub | Redeem | Code | Offer | Eligibility | Ends |
 | --- | --- | --- | --- | --- | --- | --- |
-| Taskade Genesis | [taskade.com/ai/startups](https://www.taskade.com/ai/startups) | [taskade.com/pricing](https://www.taskade.com/pricing) | CYBER | 30% off the first year of a yearly plan | New subscribers. Yearly plans qualify. | December 31 2026 |
+| Taskade Genesis | [taskade.com](https://www.taskade.com) | [taskade.com/pricing](https://www.taskade.com/pricing) | CYBER | 30% off the first year of a yearly plan | New subscribers only. Yearly Starter, Pro, Business and Max plans qualify. | December 31 2026 |
 
 **[Back to top](#awesome-ai-tools-directory--saas-directories)**
 
