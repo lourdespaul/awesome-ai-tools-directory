@@ -11,6 +11,14 @@ Thanks for helping keep this list accurate.
 5. Regenerate the README: `python3 scripts/build_readme.py`.
 6. Open a pull request with one directory per line change and a link to its submit page.
 
+## Add or update an AI tool promo
+
+1. Edit [`data/ai-tool-deals.csv`](data/ai-tool-deals.csv). Columns: `name`, `hub_link`, `redeem_link`, `promo_code`, `offer`, `eligibility`, `ends`, `data_as_of`.
+2. Link to a public product page and the page where the code is redeemed (for example pricing).
+3. State the offer and limits exactly as the vendor does on that page.
+4. Regenerate the README: `python3 scripts/build_readme.py`.
+5. Disclose affiliation if you work for the vendor.
+
 ## What gets accepted
 
 - The site lists software, startups or AI tools and accepts submissions from makers.
