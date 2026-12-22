@@ -1,8 +1,8 @@
 # Awesome AI Tools Directory & SaaS Directories
 
-A free list of **400 directory submission sites** for AI tools, SaaS and startups: 219 AI tools directories, 110 startup directories and Product Hunt alternatives, and 44 SaaS directories. Each entry shows the type of site and whether listing is free or paid.
+A free list of **401 directory submission sites** for AI tools, SaaS and startups: 220 AI tools directories, 110 startup directories and Product Hunt alternatives, and 44 SaaS directories. Each entry shows the type of site and whether listing is free or paid.
 
-127 list for free, 89 charge to list, and 184 do not state a price. Data as of 2026-11-09.
+128 list for free, 89 charge to list, and 184 do not state a price. Data as of 2026-11-09.
 
 - **Spreadsheet:** [`data/saas-directories.csv`](data/saas-directories.csv) (name, link, type, cost to list, date)
 - **Web version:** [indietorch.com/saas-directories](https://indietorch.com/saas-directories)
@@ -12,7 +12,7 @@ A free list of **400 directory submission sites** for AI tools, SaaS and startup
 
 ## Contents
 
-- [AI tools directory list](#ai-tools-directory-list) (219)
+- [AI tools directory list](#ai-tools-directory-list) (220)
 - [Product Hunt alternatives and startup directories](#product-hunt-alternatives-and-startup-directories) (110)
 - [SaaS directories and review sites](#saas-directories-and-review-sites) (44)
 - [Deals and lifetime-deal marketplaces](#deals-and-lifetime-deal-marketplaces) (11)
@@ -40,6 +40,7 @@ Every AI tools directory we found where you can submit your AI tool, agent or GP
 | [Futurepedia](https://www.futurepedia.io/submit-tool) | futurepedia.io/submit-tool | Paid |
 | [ToolPilot](https://www.toolpilot.ai/pages/submit-your-ai-tool) | toolpilot.ai/pages/submit-your-ai-tool | Paid |
 | [Future Tools](https://www.futuretools.io/submit-a-tool) | futuretools.io/submit-a-tool | Free |
+| [Tool Index](https://toolindex.net/submit) | toolindex.net/submit | Free |
 | [Toolify.ai](https://www.toolify.ai/submit) | toolify.ai/submit | Paid |
 | [Dang](https://dang.ai) | dang.ai | Free |
 | [AI Tool Directory](https://tooldirectory.ai/submit-tool) | tooldirectory.ai/submit-tool | Free |
