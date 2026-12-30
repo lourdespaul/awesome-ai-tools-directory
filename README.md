@@ -1,8 +1,8 @@
 # Awesome AI Tools Directory & SaaS Directories
 
-A free list of **400 directory submission sites** for AI tools, SaaS and startups: 219 AI tools directories, 110 startup directories and Product Hunt alternatives, and 44 SaaS directories. Each entry shows the type of site and whether listing is free or paid.
+A free list of **401 directory submission sites** for AI tools, SaaS and startups: 219 AI tools directories, 110 startup directories and Product Hunt alternatives, and 45 SaaS directories. Each entry shows the type of site and whether listing is free or paid.
 
-127 list for free, 89 charge to list, and 184 do not state a price. Data as of 2026-11-09.
+128 list for free, 89 charge to list, and 184 do not state a price. Data as of 2026-11-09.
 
 - **Spreadsheet:** [`data/saas-directories.csv`](data/saas-directories.csv) (name, link, type, cost to list, date)
 - **Web version:** [indietorch.com/saas-directories](https://indietorch.com/saas-directories)
@@ -14,7 +14,7 @@ A free list of **400 directory submission sites** for AI tools, SaaS and startup
 
 - [AI tools directory list](#ai-tools-directory-list) (219)
 - [Product Hunt alternatives and startup directories](#product-hunt-alternatives-and-startup-directories) (110)
-- [SaaS directories and review sites](#saas-directories-and-review-sites) (44)
+- [SaaS directories and review sites](#saas-directories-and-review-sites) (45)
 - [Deals and lifetime-deal marketplaces](#deals-and-lifetime-deal-marketplaces) (11)
 - [Tools and no-code directories](#tools-and-no-code-directories) (5)
 - [Communities](#communities) (3)
@@ -403,6 +403,7 @@ Software directories and review sites that buyers use to compare SaaS tools.
 | [Liaise Platform](https://liaiseplatform.com) | liaiseplatform.com | Free |
 | [Tekpon](https://tekpon.com) | tekpon.com | Paid |
 | [Alternatives.co](https://alternatives.co) | alternatives.co | Free |
+| [Altworthy](https://altworthy.com/submit) | altworthy.com/submit | Free |
 | [Productivity Directory](https://productivity.directory) | productivity.directory | Free |
 | [Affiliate Watch](https://affiliate.watch) | affiliate.watch | Free |
 | [OpenAlternative](https://openalternative.co) | openalternative.co | Free |
