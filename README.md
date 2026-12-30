@@ -1,8 +1,8 @@
 # Awesome AI Tools Directory & SaaS Directories
 
-A free list of **400 directory submission sites** for AI tools, SaaS and startups: 219 AI tools directories, 110 startup directories and Product Hunt alternatives, and 44 SaaS directories. Each entry shows the type of site and whether listing is free or paid.
+A free list of **401 directory submission sites** for AI tools, SaaS and startups: 220 AI tools directories, 110 startup directories and Product Hunt alternatives, and 44 SaaS directories. Each entry shows the type of site and whether listing is free or paid.
 
-127 list for free, 89 charge to list, and 184 do not state a price. Data as of 2026-11-09.
+128 list for free, 89 charge to list, and 184 do not state a price. Data as of 2026-11-09.
 
 - **Spreadsheet:** [`data/saas-directories.csv`](data/saas-directories.csv) (name, link, type, cost to list, date)
 - **Web version:** [indietorch.com/saas-directories](https://indietorch.com/saas-directories)
@@ -12,7 +12,7 @@ A free list of **400 directory submission sites** for AI tools, SaaS and startup
 
 ## Contents
 
-- [AI tools directory list](#ai-tools-directory-list) (219)
+- [AI tools directory list](#ai-tools-directory-list) (220)
 - [Product Hunt alternatives and startup directories](#product-hunt-alternatives-and-startup-directories) (110)
 - [SaaS directories and review sites](#saas-directories-and-review-sites) (44)
 - [Deals and lifetime-deal marketplaces](#deals-and-lifetime-deal-marketplaces) (11)
@@ -251,6 +251,7 @@ Every AI tools directory we found where you can submit your AI tool, agent or GP
 | [Webspot](https://webspot.app/) | webspot.app | Not listed |
 | [Yet Another AI Tool Directory](https://yaatd.com/) | yaatd.com | Not listed |
 | [ZPlatform.ai](https://zplatform.ai) | zplatform.ai | Not listed |
+| [twenty47tools](https://www.twenty47tools.com/) | twenty47tools.com | Free |
 
 **[Back to top](#awesome-ai-tools-directory--saas-directories)**
 
