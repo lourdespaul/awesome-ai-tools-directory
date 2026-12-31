@@ -1,8 +1,8 @@
 # Awesome AI Tools Directory & SaaS Directories
 
-A free list of **400 directory submission sites** for AI tools, SaaS and startups: 219 AI tools directories, 110 startup directories and Product Hunt alternatives, and 44 SaaS directories. Each entry shows the type of site and whether listing is free or paid.
+A free list of **403 directory submission sites** for AI tools, SaaS and startups: 220 AI tools directories, 110 startup directories and Product Hunt alternatives, and 46 SaaS directories. Each entry shows the type of site and whether listing is free or paid.
 
-127 list for free, 89 charge to list, and 184 do not state a price. Data as of 2026-11-09.
+127 list for free, 92 charge to list, and 184 do not state a price. Data as of 2026-11-09.
 
 - **Spreadsheet:** [`data/saas-directories.csv`](data/saas-directories.csv) (name, link, type, cost to list, date)
 - **Web version:** [indietorch.com/saas-directories](https://indietorch.com/saas-directories)
@@ -12,9 +12,9 @@ A free list of **400 directory submission sites** for AI tools, SaaS and startup
 
 ## Contents
 
-- [AI tools directory list](#ai-tools-directory-list) (219)
+- [AI tools directory list](#ai-tools-directory-list) (220)
 - [Product Hunt alternatives and startup directories](#product-hunt-alternatives-and-startup-directories) (110)
-- [SaaS directories and review sites](#saas-directories-and-review-sites) (44)
+- [SaaS directories and review sites](#saas-directories-and-review-sites) (46)
 - [Deals and lifetime-deal marketplaces](#deals-and-lifetime-deal-marketplaces) (11)
 - [Tools and no-code directories](#tools-and-no-code-directories) (5)
 - [Communities](#communities) (3)
@@ -251,6 +251,7 @@ Every AI tools directory we found where you can submit your AI tool, agent or GP
 | [Webspot](https://webspot.app/) | webspot.app | Not listed |
 | [Yet Another AI Tool Directory](https://yaatd.com/) | yaatd.com | Not listed |
 | [ZPlatform.ai](https://zplatform.ai) | zplatform.ai | Not listed |
+| [Agent Index](https://aiagentindex.com/get-listed/) | aiagentindex.com/get-listed | Paid |
 
 **[Back to top](#awesome-ai-tools-directory--saas-directories)**
 
@@ -423,6 +424,8 @@ Software directories and review sites that buyers use to compare SaaS tools.
 | [Open SaaS Directory](https://opensaas.directory/) | opensaas.directory | Not listed |
 | [Software Select](https://softwareselecthq.com/) | softwareselecthq.com | Not listed |
 | [PlatformsDirectory.com](https://www.platformsdirectory.com/) | platformsdirectory.com | Not listed |
+| [itjustclicked](https://itjustclicked.com/get-listed) | itjustclicked.com/get-listed | Paid |
+| [Lister](https://www.lister.ai/companies) | lister.ai/companies | Paid |
 
 **[Back to top](#awesome-ai-tools-directory--saas-directories)**
 
